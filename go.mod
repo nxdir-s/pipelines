@@ -1,3 +1,3 @@
 module github.com/nxdir-s/pipelines
 
-go 1.26
+go 1.27
